@@ -1,25 +1,23 @@
 class Solution {
 public:
-    vector<vector<int>> ans;
 
-    void solve(vector<int>& nums, int idx, vector<int>& temp) {
-        if(idx == nums.size()) {
-            ans.push_back(temp);
+    void returnSubset(vector<int>&nums,vector<vector<int>>&ans,vector<int>ds,int n,int idx){
+        if(idx==n){
+            ans.push_back(ds);
             return;
         }
+        ds.push_back(nums[idx]);
+        returnSubset(nums,ans,ds,n,idx+1);
+        ds.pop_back();
+         returnSubset(nums,ans,ds,n,idx+1);
 
-        // Include
-        temp.push_back(nums[idx]);
-        solve(nums, idx+1, temp);
-
-        // Exclude
-        temp.pop_back();
-        solve(nums, idx+1, temp);
     }
-
     vector<vector<int>> subsets(vector<int>& nums) {
-        vector<int> temp;
-        solve(nums, 0, temp);
+        int n=nums.size();
+        vector<vector<int>>ans;
+        vector<int>ds;
+        returnSubset(nums,ans,ds,n,0);
         return ans;
+
     }
 };
