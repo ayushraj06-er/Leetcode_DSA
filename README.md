@@ -171,4 +171,8 @@
 | [0078-subsets](https://github.com/ayushraj06-er/Leetcode_DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ayushraj06-er/Leetcode_DSA/tree/master/0090-subsets-ii) |
 | [0371-sum-of-two-integers](https://github.com/ayushraj06-er/Leetcode_DSA/tree/master/0371-sum-of-two-integers) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/ayushraj06-er/Leetcode_DSA/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
